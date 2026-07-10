@@ -16,7 +16,7 @@
 ## 🧑‍💻 Who I Am
 
 ```typescript
-const webwizardaj = {
+const Ashwani jha = {
   title: "BTech IT Student",
   stack: {
     languages: ["Python", "SQL", "C++", "JavaScript", "HTML", "CSS"],
