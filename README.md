@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=220&section=header&text=webwizardaj&fontSize=60&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=BTech%20IT%20Student%20%7C%20AI%2FML%20Enthusiast&descAlignY=55&descSize=20" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=220&section=header&text=Ashwani%20Jha&fontSize=60&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=BTech%20IT%20Student%20%7C%20AI%2FML%20Enthusiast&descAlignY=55&descSize=20" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=39D353&center=true&vCenter=true&width=600&lines=BTech+IT+Student;Machine+Learning+%26+Deep+Learning;RAG+%2B+LLM+Applications;Turning+Data+into+Decisions" alt="Typing SVG" />
 
